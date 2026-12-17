@@ -1,0 +1,176 @@
+# BAKER-SBITE
+## THE ART OF LUXURY BAKING
+### Luxury Bakery Website – Project Documentation
+
+**Project Title:** Baker-sBite – Luxury Bakery Website  
+**Project Type:** Front-End Web Development  
+**Project Category:** Bakery & E-Commerce Website  
+**Project Tagline:** *Every Bite Is a Taste of Luxury.*
+
+## PROJECT GITHUB REPOSITORY
+
+https://github.com/zeeshanjsnsjsks-max/Baker-sBite
+
+---
+
+## PROJECT TEAM MEMBERS
+
+1. Zeeshan Khan
+2. Usman Rao
+3. Umair
+4. Shahab Khan
+
+## PROJECT SUBMISSION DETAILS
+
+**Submitted To:** Miss Sukaina  
+**Institute:** Aptech  
+**Submission Date:** 17 December 2026
+
+---
+
+## 1. INTRODUCTION
+
+Baker-sBite is a modern luxury bakery website designed to provide customers with an elegant and enjoyable online shopping experience. It showcases a premium collection of freshly baked cakes, pastries, desserts, cookies, and other bakery products.
+
+The main purpose of this project is to combine creativity, luxury design, and modern web technologies to develop a professional online bakery platform.
+
+## 2. PROJECT OBJECTIVES
+
+- Develop a premium and attractive bakery website.
+- Display bakery products with images, descriptions, and prices.
+- Provide an easy-to-use shopping experience.
+- Implement an interactive shopping cart.
+- Allow customers to place orders through WhatsApp.
+- Create a responsive website.
+- Provide an elegant and professional user interface.
+
+## 3. WEBSITE FEATURES
+
+**Home Page**
+- Luxury hero section.
+- Featured bakery products.
+- Special offers.
+- Shop Now and Explore Collection buttons.
+
+**Menu Page**
+- Bakery product categories.
+- Product images and descriptions.
+- Product prices.
+- Add-to-cart functionality.
+- WhatsApp ordering.
+
+**Our Story Page**
+- Brand introduction.
+- Bakery background and vision.
+- Bakery philosophy.
+
+**Gallery Page**
+- Premium bakery photography.
+- Cake and dessert collections.
+- Interactive image presentation.
+
+**Special Offers Page**
+- Exclusive bakery deals.
+- Seasonal promotions.
+- Discounted products.
+
+**Contact Page**
+- Contact information.
+- Customer inquiry form.
+- Location map.
+- Social media links.
+
+**Login Page**
+- Customer login form.
+- Email and password fields.
+- Form validation.
+
+**Signup Page**
+- Customer registration.
+- Personal information fields.
+- Password validation.
+
+**Shopping Cart**
+- Add and remove products.
+- Update quantities.
+- Automatic total calculation.
+- WhatsApp checkout.
+
+## 4. TECHNOLOGIES USED
+
+- HTML5 – Website structure.
+- CSS3 – Styling and animations.
+- JavaScript – Interactive functionality.
+- Bootstrap 5 – Responsive design.
+- Google Fonts – Typography.
+- Font Awesome – Icons.
+- WhatsApp Integration – Customer ordering.
+
+## 5. PROJECT WORK DISTRIBUTION
+
+**Member 1 – Zeeshan Khan**
+- Project planning and coordination.
+- Website structure.
+- Home page development.
+- Overall design consistency.
+
+**Member 2 – Usman Rao**
+- Menu page development.
+- Product presentation.
+- Product categories.
+- Shopping cart functionality.
+
+**Member 3 – Umair**
+- Our Story page.
+- Gallery page.
+- Special Offers page.
+- Website styling and animations.
+
+**Member 4 – Shahab Khan**
+- Contact page.
+- Login and Signup pages.
+- Form validation.
+- WhatsApp ordering integration and testing.
+
+## 6. RESPONSIVE DESIGN
+
+The website is designed to work on desktop computers, laptops, tablets, and smartphones, providing customers with a smooth browsing experience.
+
+## 7. FUTURE ENHANCEMENTS
+
+- Online payment gateway.
+- Customer account management.
+- Order tracking system.
+- Product reviews and ratings.
+- Admin dashboard.
+- Database integration.
+- Real-time order management.
+
+## 8. CONCLUSION
+
+Baker-sBite represents the combination of modern technology, creativity, and luxury bakery presentation. The project provides an elegant online platform where customers can explore premium bakery products and conveniently place orders.
+
+Through teamwork and modern front-end technologies, this project demonstrates practical web development skills, creative design, and interactive website functionality.
+
+**BAKER-SBITE – THE ART OF LUXURY BAKING.**
+
+---
+
+## FINAL SUBMISSION INFORMATION
+
+**Project Name:** Baker-sBite – Luxury Bakery Website
+
+**Submitted By:**
+1. Zeeshan Khan
+2. Usman Rao
+3. Umair
+4. Shahab Khan
+
+**Submitted To:** Miss Sukaina
+
+**Institute:** Aptech
+
+**Submission Date:** 17 December 2026
+
+**GitHub Repository:**  
+https://github.com/zeeshanjsnsjsks-max/Baker-sBite
